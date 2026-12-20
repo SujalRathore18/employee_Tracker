@@ -51,33 +51,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <title>Employee Registration — Task & Timesheet Tracker</title>
     <link rel="stylesheet" href="assets/css/style.main.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        body {
-            background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 100vh;
-            padding: 20px;
-        }
-        .register-card {
-            background: #FFFFFF;
-            width: 100%;
-            max-width: 500px;
-            border-radius: 12px;
-            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
-            overflow: hidden;
-        }
-        .register-header {
-            background: #090D16;
-            color: #FFFFFF;
-            padding: 24px 32px;
-            text-align: center;
-        }
-        .register-header h2 { font-size: 1.35rem; font-weight: 700; }
-        .register-header p { color: #94A3B8; font-size: 0.85rem; margin-top: 4px; }
-        .register-body { padding: 32px; }
-    </style>
 </head>
 <body>
 
