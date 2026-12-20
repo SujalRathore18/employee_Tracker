@@ -1,0 +1,10 @@
+{
+    "name": "sujalrathore18/employee-tracker",
+    "description": "Employee Daily Task & Timesheet Tracker",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*"
+    }
+}
