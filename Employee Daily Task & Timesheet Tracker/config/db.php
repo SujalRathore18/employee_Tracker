@@ -3,10 +3,10 @@
  * Database Configuration File & Auto-Migrator
  * Uses PDO with secure error handling and character set
  */
-$host = 'localhost';
-$dbname = 'employee_tracker';
-$username = 'root';
-$password = '';
+$host = getenv('DB_HOST') ?: 'localhost';
+$dbname = getenv('DB_NAME') ?: 'employee_tracker';
+$username = getenv('DB_USER') ?: 'root';
+$password = getenv('DB_PASSWORD') ?: '';
 
 try {
     $pdo = new PDO("mysql:host=$host;charset=utf8mb4", $username, $password, [
