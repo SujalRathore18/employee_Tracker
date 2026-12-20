@@ -2,14 +2,18 @@
   "version": 2,
   "builds": [
     {
-      "src": "**/*.php",
+      "src": "api/**/*.php",
       "use": "@vercel/php"
     }
   ],
   "routes": [
     {
+      "src": "/assets/(.*)",
+      "dest": "/assets/$1"
+    },
+    {
       "src": "/(.*)",
-      "dest": "/index.php"
+      "dest": "api/index.php"
     }
   ]
 }
