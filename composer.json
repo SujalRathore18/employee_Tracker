@@ -3,6 +3,6 @@
     "description": "Employee Daily Task & Timesheet Tracker",
     "type": "project",
     "require": {
-        "php": ">=7.4"
+        "php": "^8.2"
     }
 }
