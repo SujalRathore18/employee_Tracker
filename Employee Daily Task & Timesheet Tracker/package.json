@@ -1,0 +1,19 @@
+{
+  "name": "employee-daily-task-timesheet-tracker",
+  "version": "1.0.0",
+  "description": "Enterprise SaaS Employee Daily Task & Timesheet Tracker (PHP & MySQL)",
+  "main": "index.php",
+  "scripts": {
+    "start": "echo 'Run this project via XAMPP Apache & MySQL'"
+  },
+  "keywords": [
+    "php",
+    "mysql",
+    "timesheet",
+    "tracker",
+    "iwt",
+    "college-project"
+  ],
+  "author": "Sujal Rathore",
+  "license": "MIT"
+}
